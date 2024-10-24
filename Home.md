@@ -1,6 +1,6 @@
 Este wiki está creado para ofrecer una referencia rápida y estructurada de conceptos clave de programación. Abarca desde temas básicos como algoritmos y estructuras de control, hasta control de versiones y conceptos en Java. La organización de las notas es la siguiente:
 
-## Índice de Temas:
+## Índice de Temas
 
 1. **Conceptos Básicos**: Introducción a la programación, algoritmos y lenguaje de programación.
 2. **Estructuras de Control**: Selección, repetición y estructuras anidadas.
