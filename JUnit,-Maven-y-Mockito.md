@@ -1,8 +1,11 @@
-- Introducción y Configuración de JUnit
+En esta sección se cubrirán los siguientes temas: 
 
-- Pruebas Parametrizadas en JUnit
+### JUnit
+- Introducción y Configuración
+- Pruebas parametrizadas
+- Actividad Integradora
 
-- Introducción a Maven
+### Maven
 
-- 5. Uso de Mockito
+### Mockito
 
