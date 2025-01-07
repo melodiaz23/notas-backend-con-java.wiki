@@ -1,6 +1,6 @@
 Wiki creado para ofrecer una referencia rápida y estructurada de conceptos clave de programación y de Backend con Java de acuerdo a las clases tomadas a través de la plataforma Egg. 
 
-Encontrarás:
+# Temas Principales
 
 1. **Fundamentos de la Programación**  
 
